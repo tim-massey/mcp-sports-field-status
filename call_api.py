@@ -1,4 +1,5 @@
 import requests
+import json
 
 url = "https://fieldav-public.cbcity.nsw.gov.au/api/fieldTable"
 
@@ -46,4 +47,5 @@ payload = {
 
 response = requests.post(url, headers=headers, cookies=cookies, json=payload)
 response.raise_for_status()
-print(response.json())
+json_repsonse = response.json()
+print(json.dumps(json_repsonse, indent=4, sort_keys=True))
