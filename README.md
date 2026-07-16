@@ -1,4 +1,4 @@
-# field-status-mcp
+# mcp-sports-field-status
 
 FastAPI-based MCP server exposing sports field status/availability from
 Canterbury-Bankstown City Council's public field availability site.
@@ -26,3 +26,5 @@ The server exposes an MCP endpoint at `http://localhost:8000/mcp`
 takes the same `park_name` / `ward_filter` / `suburb_filter` filters and
 returns normalized field status data. Point any MCP client at that URL to
 use it.
+
+Use to establish if fields are open or closed for use based on latest council data. Can answer questions like "Is training on tonight?"
